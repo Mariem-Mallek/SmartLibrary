@@ -1,0 +1,12 @@
+55;Deep Learning;Ian Goodfellow;3;0
+35;Programmation Java;James Gosling;3;0
+10;Introduction a Python;Mark Lutz;6;0
+25;Algorithmique avancee;Thomas Cormen;2;0
+40;Bases de donnees;Ramez Elmasri;4;0
+45;Systemes d exploitation;Andrew Tanenbaum;5;0
+70;Intelligence artificielle;Stuart Russell;7;0
+60;Machine Learning;Tom Mitchell;4;0
+65;Analyse de donnees;Wes McKinney;0;2
+80;Reseaux informatiques;Andrew Tanenbaum;5;0
+75;Cloud Computing;Thomas Erl;2;1
+90;Computer Vision;Richard Szeliski;4;0

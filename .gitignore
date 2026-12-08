@@ -1,0 +1,22 @@
+# Dossiers de compilation
+bin/
+obj/
+
+# Fichiers generes par Code::Blocks
+*.depend
+*.layout
+
+# Fichiers binaires et objets
+*.exe
+*.o
+*.obj
+*.dll
+
+# Fichiers temporaires
+*.bak
+*.tmp
+*~
+
+# Fichiers systeme
+Thumbs.db
+.DS_Store
